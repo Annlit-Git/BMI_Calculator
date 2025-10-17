@@ -1,0 +1,93 @@
+:root {
+    --bg: #F4F6F5;
+    --white: #FFFFFF;
+    --text: #1E293B;
+    --green: #2E7D32;
+    --green-dark: #1B5E20;
+    --gray: #CBD5E1;
+    --shadow: rgba(0, 0, 0, 0.08);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 480px;
+    margin: 80px auto;
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: 0 4px 12px var(--shadow);
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+/* Flash messages */
+.messages {
+    margin-bottom: 10px;
+}
+.alert {
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    color: var(--white);
+    font-size: 0.95em;
+}
+.alert.success { background-color: var(--green); }
+.alert.error { background-color: #DC2626; }
+
+/* Form */
+.bmi-form label {
+    display: block;
+    color: var(--text);
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-weight: 500;
+}
+
+.bmi-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--gray);
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.bmi-form button {
+    width: 100%;
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 1em;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.bmi-form button:hover {
+    background-color: var(--green-dark);
+}
+
+/* Result Card */
+.result-card {
+    margin-top: 25px;
+    background-color: #F9FAFB;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px var(--shadow);
+}
+.result-card p {
+    margin: 6px 0;
+    color: var(--text);
+    font-size: 1.05em;
+}
